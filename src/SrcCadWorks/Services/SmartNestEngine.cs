@@ -229,7 +229,7 @@ namespace SrcCadWorks.Services
                     if (SegmentsIntersect(a1, a2, b1, b2)) return true;
                     double d = SegmentDistanceSquared(a1, a2, b1, b2);
                     if (d < minDistanceSquared) minDistanceSquared = d;
-                    if (minDistanceSquared <= limitSquared + Epsilon) return true;
+                    if (minDistanceSquared < limitSquared - Epsilon) return true;
                 }
             }
             return false;
